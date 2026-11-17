@@ -1,4 +1,8 @@
-# VideoTube Lite
+# VideoTube Lite · Práctica de despliegue estático
+
+**Contexto:** fork de aprendizaje del proyecto de [LeirBaGMC](https://github.com/LeirBaGMC). Conservo la autoría y la guía original; mi repositorio documenta la práctica con S3 y GitHub Actions. Los nombres de bucket del material son ejemplos del entorno original: usa únicamente recursos propios o autorizados.
+
+Para revisar la interfaz sin AWS, abre `site/index.html` o sirve `site/` con un servidor HTTP local.
 
 Una página HTML/CSS para enseñar este recorrido:
 
